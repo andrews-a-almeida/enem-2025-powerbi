@@ -1,0 +1,15 @@
+# Microdados do INEP (vários GB): cada pessoa baixa do site do INEP
+microdados_enem_2023/
+microdados_enem_2025/
+*.zip
+
+# Arquivos gerados pelos scripts
+data/processed/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Credenciais (nunca no repositório)
+.env
